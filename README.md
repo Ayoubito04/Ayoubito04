@@ -187,7 +187,7 @@ Durante mis prácticas profesionales trabajé en una aplicación de producción 
 
 🎓 **Máster en Desarrollo Web**
 
-🏅 **Microsoft Certified: Azure AI Fundamentals (AI-900)**
+🏅 **Microsoft Certified: Azure AI Fundamentals (AI-901) (en preparación)**
 
 ---
 
