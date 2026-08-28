@@ -196,7 +196,7 @@ ThePower
 
 # 🏅 Certificación
 
-**Microsoft Certified: Azure AI Fundamentals (AI-900)**
+**Microsoft Certified: Azure AI Fundamentals (AI-900) (en preparación)**
 
 ---
 
