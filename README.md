@@ -1,174 +1,229 @@
-# 👋 Hi, I'm Ayoub Arramdani
+# 👋 Hola, soy Ayoub Arramdani
 
-### 💻 Software Developer | Full Stack Developer
+### 💻 Junior Full Stack Developer
 
-I'm a Software Developer passionate about building **web and mobile applications**, from backend APIs and database design to modern user interfaces.
+Soy **Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM)** especializado en desarrollo **Full Stack**.
 
-I have experience working in a **corporate production environment**, developing software with **.NET, React and SQL Server**, as well as building my own full-stack and mobile applications.
+Me gusta construir aplicaciones completas, trabajando tanto en la **interfaz y experiencia de usuario** como en la **lógica de negocio, APIs y bases de datos**.
 
-I'm particularly interested in **Full Stack Development, backend development, APIs and scalable applications**, and I enjoy learning new technologies and adapting quickly to different environments.
-
----
-
-## 🚀 About Me
-
-* 🎓 Higher Technician in **Multiplatform Application Development (DAM)**
-* 🌐 Master's Degree in **Web Development**
-* 💼 Software Developer experience with **.NET & React**
-* 📱 Developed and published a mobile fitness application on **Google Play**
-* 🔐 Experience with **REST APIs, JWT authentication and bcrypt**
-* 🗄️ Experience with both **SQL and NoSQL databases**
-* 🌱 Currently improving my skills in modern web development and cloud technologies
-* ⚡ I enjoy understanding how technologies work rather than simply memorizing syntax
+Actualmente busco una oportunidad profesional como **desarrollador Full Stack / Software Developer**, donde pueda seguir creciendo y aportar mis conocimientos en proyectos reales.
 
 ---
 
-## 🛠️ Tech Stack
+## 🚀 Sobre mí
 
-### Languages
+* 🎓 Técnico Superior en **Desarrollo de Aplicaciones Multiplataforma (DAM)**
+* 🌐 Máster en **Desarrollo Web**
+* 💼 Experiencia profesional como **Desarrollador Full Stack .NET**
+* ⚛️ Desarrollo web con **React**
+* 📱 Desarrollo móvil con **React Native**
+* 🔌 Desarrollo de **APIs REST** con Node.js, Express y .NET
+* 🗄️ Experiencia con bases de datos **PostgreSQL, SQL Server, MySQL y MongoDB**
+* 🔐 Autenticación y autorización mediante **JWT**
+* 🌱 Siempre aprendiendo nuevas tecnologías y mejorando mis habilidades
+
+---
+
+## 🛠️ Tecnologías
+
+### Frontend
 
 <p>
-  <img src="https://skillicons.dev/icons?i=js,ts,cs,java,sql" />
+<img src="https://skillicons.dev/icons?i=react,js,html,css,vite" />
 </p>
 
-### Frontend & Mobile
-
-<p>
-  <img src="https://skillicons.dev/icons?i=react,html,css" />
-</p>
+**React · React Native · JavaScript · HTML · CSS · Vite**
 
 ### Backend
 
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,dotnet" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,dotnet,java" />
 </p>
 
-### Databases & ORM
+**Node.js · Express · .NET · ASP.NET Core · Java · APIs REST · JWT**
+
+### Bases de datos
 
 <p>
-  <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql" />
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql" />
 </p>
 
-**Also:** SQL Server · Prisma ORM · JDBC
+**PostgreSQL · SQL Server · MySQL · MongoDB · Prisma ORM · JDBC**
 
-### Tools & Platforms
+### Herramientas
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,gitlab,docker,azure,vercel" />
+<img src="https://skillicons.dev/icons?i=git,github,gitlab,docker,azure,vercel" />
 </p>
 
----
-
-# 📌 Featured Projects
-
-## 🏋️ GoFight — Fitness Mobile Application
-
-**React Native · Expo · Node.js · Express · Prisma · PostgreSQL · JWT**
-
-A full-stack fitness application developed as my **Final Degree Project**.
-
-* 📱 Mobile application built with React Native and Expo
-* 🔌 REST API developed with Node.js and Express
-* 🗄️ PostgreSQL database with Prisma ORM
-* 🔐 JWT authentication and bcrypt password hashing
-* ☁️ Cloudinary integration for multimedia management
-* 🎮 Gamification system with streaks, rankings and calorie tracking
-* 🖥️ Administration panel
-* 🚀 Published on Google Play
-
-👉 [View repository](https://github.com/Ayoubito04)
+**Git · GitHub · GitLab · Docker · Azure · Vercel · Cloudinary · Maven**
 
 ---
 
-## 🎮 ByteStore — Video Game Web Platform
+# 📌 Proyectos destacados
 
-**React · Node.js · Express · MongoDB · JWT**
+## 🥊 GoFight
 
-A full-stack web platform inspired by an online video game store.
+### Aplicación móvil de fitness y boxeo
 
-* ⚛️ Frontend developed with React
-* 🔌 REST backend with Node.js and Express
-* 🍃 MongoDB database
-* 🔐 JWT-based authentication
-* 📊 Initial data loading through Excel → CSV processing
-* 📱 Responsive web interface
+**React Native · Expo · Node.js · Express · Prisma · PostgreSQL · JWT · Cloudinary**
 
-👉 [View repository](https://github.com/Ayoubito04)
+Mi proyecto más reciente y **Proyecto Final de Grado**.
+
+GoFight es una aplicación móvil de fitness orientada al boxeo que combina entrenamiento y gamificación.
+
+### Características principales
+
+* 📱 Aplicación móvil desarrollada con React Native y Expo
+* 🔌 API REST desarrollada con Node.js y Express
+* 🗄️ PostgreSQL + Prisma ORM
+* 🔐 Autenticación mediante JWT
+* 🔒 Contraseñas protegidas mediante bcrypt
+* ☁️ Gestión de imágenes mediante Cloudinary
+* 🔥 Sistema de rachas
+* 🏆 Rankings
+* 🔥 Sistema de gamificación inspirado en aplicaciones como Duolingo
+* 📊 Seguimiento de calorías
+* 🖥️ Panel de administración
+* 🔗 Arquitectura cliente-servidor
 
 ---
 
-## 🖥️ Lampreas Violeta — Desktop Application
+## 🎮 ByteStore
 
-**Java 17 · Maven · JavaFX · JDBC · PostgreSQL**
+### Plataforma web de videojuegos
 
-Desktop application developed in Java with a focus on clean architecture and database management.
+**React · Vite · Node.js · Express · MongoDB · JWT**
+
+Proyecto final de mi **Máster en Desarrollo Web**.
+
+ByteStore es una plataforma web tipo tienda de videojuegos con catálogo, biblioteca personal, reviews y autenticación.
+
+### Características principales
+
+* 🎮 Catálogo de videojuegos
+* 📚 Biblioteca personal
+* ⭐ Sistema de reviews
+* 🔐 Autenticación mediante JWT
+* ⚛️ Frontend desarrollado con React
+* 🚀 Backend desarrollado con Node.js y Express
+* 🍃 MongoDB
+* 📊 Carga inicial de datos mediante Excel → CSV
+* 📱 Diseño responsive
+
+🔗 **[Ver proyecto](https://byte-store-frontend-git-master-ayoubs-projects-8755d914.vercel.app/)**
+
+🔗 **[Frontend](https://github.com/Ayoubito04/ByteStore-Frontend)**
+
+🔗 **[Backend](https://github.com/Ayoubito04/ByteStore-Backend)**
+
+---
+
+## 🖥️ Lampreas Violeta
+
+### Aplicación de escritorio
+
+**Java 17 · JavaFX · Maven · JDBC · PostgreSQL**
+
+Aplicación de escritorio desarrollada en Java con conexión a PostgreSQL.
+
+### Características
 
 * ☕ Java 17
-* 🎨 JavaFX user interface
-* 🗄️ PostgreSQL database
-* 🔗 JDBC database connectivity
-* 🏗️ DAO pattern
-* 📦 Jackson serialization
-* 🔧 Maven project management
-
-👉 [View repository](https://github.com/Ayoubito04)
+* 🎨 JavaFX
+* 🗄️ PostgreSQL
+* 🔗 JDBC
+* 🏗️ Patrón DAO
+* 📦 Maven
+* 🔄 Serialización mediante Jackson
 
 ---
 
-# 💼 Professional Experience
+# 💼 Experiencia profesional
 
-### Software Developer — Mercanza
+### 👨‍💻 Desarrollador Full Stack .NET — Mercanza
 
-**Feb 2026 – Jun 2026**
+**Febrero 2026 – Junio 2026**
 
-Worked as a Software Developer in a real corporate environment, contributing to a production **life insurance management platform**.
+Durante mis prácticas profesionales trabajé en una aplicación de producción para la **gestión de seguros de vida**, dentro de un equipo de desarrollo Full Stack.
 
-**Technologies:** .NET · ASP.NET Core · React · SQL Server · Git
+**Tecnologías utilizadas:**
 
-* Developed backend functionality using ASP.NET Core
-* Integrated backend services with React interfaces
-* Developed modules for agreement templates and accreditations
-* Implemented user role administration
-* Designed and queried SQL Server databases
-* Worked with Git using a branch-based workflow
-* Collaborated within an Agile development environment
+`.NET · ASP.NET Core · React · SQL Server · Git · GitLab`
 
----
+### Algunas de mis tareas
 
-# 📚 Education
-
-🎓 **Higher Technician in Multiplatform Application Development (DAM)**
-ThePower / Prometeo
-
-🎓 **Master's Degree in Web Development**
-ThePower
+* Desarrollo de funcionalidades backend con **ASP.NET Core**
+* Integración de APIs y lógica de servidor con **React**
+* Desarrollo de módulos de gestión de acreditaciones
+* Gestión de plantillas de acuerdos e informes
+* Implementación de control de acceso mediante **roles**
+* Filtrado de información según el perfil del usuario
+* Trabajo con **SQL Server**
+* Refactorización de configuraciones y eliminación de información hardcodeada
+* Resolución de conflictos y gestión de ramas mediante Git/GitLab
+* Trabajo dentro de una metodología ágil
 
 ---
 
-# 📜 Certification
+# 🎯 Qué puedo hacer
 
-🏅 **Microsoft Certified: Azure AI Fundamentals (AI-900)** — Microsoft
+| Área                    | Tecnologías                            |
+| ----------------------- | -------------------------------------- |
+| 🌐 Frontend             | React, JavaScript, HTML, CSS           |
+| 📱 Desarrollo móvil     | React Native, Expo                     |
+| ⚙️ Backend              | Node.js, Express, .NET, ASP.NET Core   |
+| 🔌 APIs                 | REST, JWT                              |
+| 🗄️ Bases de datos      | PostgreSQL, SQL Server, MySQL, MongoDB |
+| 🔧 ORM / acceso a datos | Prisma, JDBC                           |
+| 🔐 Seguridad            | JWT, bcrypt                            |
+| 📦 Control de versiones | Git, GitHub, GitLab                    |
 
 ---
 
-# 🌍 Languages
+# 📚 Formación
 
-🇪🇸 **Spanish** — Native
-🇬🇧 **English** — B2
+🎓 **Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM)**
+
+🎓 **Máster en Desarrollo Web**
+
+🏅 **Microsoft Certified: Azure AI Fundamentals (AI-900)**
 
 ---
 
-# 📫 Let's Connect
+# 🌍 Idiomas
 
-<p>
-  <a href="https://www.linkedin.com/in/ayoub-arramdani-b49b64311">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
-  </a>
-  <a href="mailto:ayoubarramdani091@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail" />
-  </a>
+🇪🇸 **Español** — Nativo
+
+🇬🇧 **Inglés** — B2
+
+---
+
+# 🌐 Portfolio
+
+🚀 **Visita mi portfolio:**
+**[ayoub-arramdani.dev](#)**
+
+---
+
+# 📫 Contacto
+
+<p align="left">
+<a href="https://github.com/Ayoubito04">
+<img src="https://img.shields.io/badge/GitHub-Ayoubito04-181717?style=for-the-badge&logo=github" />
+</a>
+
+<a href="https://www.linkedin.com/in/ayoub-arramdani-b49b64311/">
+<img src="https://img.shields.io/badge/LinkedIn-Ayoub%20Arramdani-0A66C2?style=for-the-badge&logo=linkedin" />
+</a>
+
+<a href="mailto:ayoubarramdani091@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contacto-EA4335?style=for-the-badge&logo=gmail" />
+</a>
 </p>
 
 ---
 
-⭐ **Thanks for visiting my profile!**
+### ⭐ Gracias por visitar mi perfil
+
+**Siempre aprendiendo. Siempre construyendo.**
