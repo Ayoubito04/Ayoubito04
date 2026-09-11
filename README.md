@@ -51,9 +51,9 @@ Busco incorporarme a un equipo donde aportar y seguir aprendiendo. 📍 Alicante
 **PostgreSQL · MySQL · SQL Server · MongoDB · Prisma · Supabase**
 
 ### Herramientas
-<p><img src="https://skillicons.dev/icons?i=git,github,gitlab,vscode,idea,androidstudio,docker,vercel" /></p>
+<p><img src="https://skillicons.dev/icons?i=git,github,gitlab,vscode,idea,androidstudio,vercel" /></p>
 
-**Git · GitHub · GitLab · Visual Studio Code · IntelliJ IDEA · Android Studio · Docker · Cloudinary · Render · Vercel**
+**Git · GitHub · GitLab · Visual Studio Code · IntelliJ IDEA · Android Studio · Cloudinary · Render · Vercel**
 
 ---
 
@@ -127,10 +127,6 @@ Aplicación asistencial y sanitaria para la **gestión de seguros de vida**, en 
   <a href="https://www.linkedin.com/in/ayoub-arramdani-b49b64311"><img src="https://img.shields.io/badge/LinkedIn-ayoub--arramdani-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="https://github.com/Ayoubito04"><img src="https://img.shields.io/badge/GitHub-Ayoubito04-181717?style=for-the-badge&logo=github" /></a>
   <a href="mailto:ayoubarramdani091@gmail.com"><img src="https://img.shields.io/badge/Gmail-ayoubarramdani091-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-</p>
-  <a href="https://www.linkedin.com/in/ayoub-arramdani-b49b64311/">
-    <img src="https://img.shields.io/badge/LinkedIn-Ayoub%20Arramdani-0A66C2?style=for-the-badge&logo=linkedin" />
-  </a>
 </p>
 
 ---
