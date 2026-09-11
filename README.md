@@ -1,226 +1,133 @@
 # 👋 ¡Hola! Soy Ayoub Arramdani
 
-### 💻 Junior Full Stack Developer
+### 💻 Junior Full Stack Developer · React · Node.js · React Native · .NET
 
-Soy **Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM)** especializado en desarrollo Full Stack.
+<p>
+  <a href="https://portafolio-ayoub-arramdani-dev.vercel.app/"><img src="https://img.shields.io/badge/🌐_Portafolio-visitar-6d5ce7?style=for-the-badge" /></a>
+  <a href="https://www.linkedin.com/in/ayoub-arramdani-b49b64311"><img src="https://img.shields.io/badge/LinkedIn-Ayoub_Arramdani-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:ayoubarramdani091@gmail.com"><img src="https://img.shields.io/badge/Email-contactar-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
 
-Me gusta construir aplicaciones **web y móviles completas**, trabajando tanto en la interfaz como en la lógica del servidor, las APIs y las bases de datos.
+Técnico Superior en **Desarrollo de Aplicaciones Multiplataforma (DAM)** y Máster en **Desarrollo Web Full Stack**. Construyo aplicaciones **web y móviles de principio a fin**: interfaz, API REST, autenticación, base de datos y despliegue en producción.
 
-Actualmente estoy orientado al desarrollo de software y busco seguir creciendo profesionalmente dentro de un equipo donde pueda aportar mis conocimientos y continuar aprendiendo nuevas tecnologías.
+Busco incorporarme a un equipo donde aportar y seguir aprendiendo. 📍 Alicante · Remoto o híbrido.
 
 ---
 
 ## 🚀 Sobre mí
 
-* 🎓 Técnico Superior en **Desarrollo de Aplicaciones Multiplataforma (DAM)**
-* 🎓 Máster en **Desarrollo Web**
-* 💼 Experiencia profesional como **Software Developer**
-* ⚛️ Desarrollo frontend con **React**
-* 📱 Desarrollo móvil con **React Native**
-* 🔧 Desarrollo backend con **Node.js, Express y .NET**
-* 🗄️ Trabajo con bases de datos **PostgreSQL, MongoDB, MySQL y SQL Server**
-* 🔐 Implementación de autenticación mediante **JWT**
-* 🌱 Siempre buscando aprender nuevas tecnologías y mejorar mis habilidades
-* 🤝 Experiencia trabajando en equipo con **Git y GitLab**
+* 🎓 Técnico Superior en **DAM** (titulación oficial)
+* 🎓 Máster en **Desarrollo Web Full Stack** — ThePower
+* 💼 Prácticas profesionales como **Full Stack Developer .NET** en Mercanza
+* ⚛️ Frontend con **React** · 📱 Móvil con **React Native, Flutter y Kotlin**
+* 🔧 Backend con **Node.js, Express y .NET (C#)**
+* 🗄️ Bases de datos **PostgreSQL, SQL Server, MySQL y MongoDB**
+* 🔐 Autenticación con **JWT, Google OAuth y RBAC**
+* 🤝 Trabajo en equipo con **Git / GitLab** y metodología ágil
+* 🌱 Próximo paso: **DAW** y seguir profundizando en desarrollo móvil
 
 ---
 
 ## 🛠️ Tecnologías
 
 ### Frontend
+<p><img src="https://skillicons.dev/icons?i=react,js,html,css,vite" /></p>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=react,js,html,css,vite" />
-</p>
+**React · JavaScript · HTML · CSS · Vite**
 
-**React · React Native · JavaScript · HTML · CSS · Vite**
+### Móvil
+<p><img src="https://skillicons.dev/icons?i=react,flutter,dart,kotlin" /></p>
+
+**React Native · Expo · Flutter · Dart · Kotlin · XML**
 
 ### Backend
+<p><img src="https://skillicons.dev/icons?i=nodejs,express,dotnet,cs,java" /></p>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,dotnet,java" />
-</p>
-
-**Node.js · Express · .NET · Java · REST API · JWT**
+**Node.js · Express · .NET · C# · Java · REST API · JWT**
 
 ### Bases de datos
+<p><img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,prisma,supabase" /></p>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql" />
-</p>
-
-**PostgreSQL · MongoDB · MySQL · SQL Server · Prisma**
+**PostgreSQL · MySQL · SQL Server · MongoDB · Prisma · Supabase**
 
 ### Herramientas
+<p><img src="https://skillicons.dev/icons?i=git,github,gitlab,vscode,idea,androidstudio,docker,vercel" /></p>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,gitlab,docker,azure,vercel" />
-</p>
-
-**Git · GitHub · GitLab · Docker · Cloudinary · Vercel**
+**Git · GitHub · GitLab · Visual Studio Code · IntelliJ IDEA · Android Studio · Docker · Cloudinary · Render · Vercel**
 
 ---
 
-# 💼 Experiencia profesional
+## 💼 Experiencia profesional
 
-## Software Developer — Mercanza
+### Full Stack Developer .NET — Mercanza
+**Febrero 2026 – Junio 2026** · Madrid (remoto) · Prácticas profesionales
 
-**Febrero 2026 – Junio 2026**
+Aplicación asistencial y sanitaria para la **gestión de seguros de vida**, en un equipo que cubría el ciclo completo: del diseño de la base de datos a la interfaz. Área principal: gestión de acreditaciones.
 
-Durante mis prácticas profesionales trabajé en una aplicación de carácter asistencial para la **gestión de seguros de vida**, participando en el desarrollo de funcionalidades tanto del backend como del frontend.
+`.NET` · `C#` · `React` · `SQL Server` · `GitLab` · `RBAC`
 
-### 🔹 Tecnologías
-
-`.NET` · `React` · `SQL Server` · `GitLab`
-
-### 🔹 Principales tareas
-
-* Desarrollo de funcionalidades utilizando **ASP.NET Core y React**.
-* Desarrollo del módulo de **Plantillas de Acuerdo e Informes ICG**.
-* Validación y procesamiento de archivos Excel.
-* Persistencia y actualización de información en **SQL Server**.
-* Desarrollo de **Acreditaciones Sectoriales e Individuales**.
-* Implementación de control de acceso basado en roles (**RBAC**).
-* Filtrado de información según el perfil del usuario.
-* Implementación de logs de auditoría.
-* Refactorización de configuraciones para eliminar valores hardcodeados.
-* Trabajo colaborativo utilizando **Git/GitLab** y metodología ágil.
+* **Acreditaciones sectoriales:** UI adaptada al sistema de diseño, descarga automática de PDFs, control de acceso por perfiles (RBAC) y filtrado del grid por Mutua.
+* **Informes ICG:** validación de ficheros Excel y campos obligatorios, persistencia con estados y procesado desde el frontend.
+* **Acreditaciones individuales:** flujo funcional completo y logs de auditoría alineados con el estándar del equipo.
+* **Refactorización:** migración de conexiones y rutas hardcodeadas a `appsettings.json` / `secrets.json`; coordinación de ramas en GitLab.
 
 ---
 
-# 📂 Proyectos destacados
+## 📂 Proyectos destacados
 
-## 🎮 ByteStore
+| Proyecto | Descripción | Stack | Enlaces |
+|---|---|---|---|
+| 🥊 **GoFight** | App móvil de fitness para boxeo con gamificación (rachas, puntos, ranking) y panel de administración. TFG de DAM · proyecto grupal. | React Native · Expo · Node.js · Express · PostgreSQL · Prisma · Supabase · Google OAuth · Render | [📱 Portal de descarga](https://proyecto2-react-8ed4-two.vercel.app) · [💻 Código](https://github.com/Ayoubito04/GoFight) |
+| 🎮 **ByteStore** | Galería de videojuegos full stack: catálogo, biblioteca personal y reviews con autenticación JWT. Proyecto final de máster. | React · Vite · Node.js · Express · MongoDB · JWT · Vercel | [🌐 Demo](https://byte-store-frontend-git-master-ayoubs-projects-8755d914.vercel.app/) · [💻 Frontend](https://github.com/Ayoubito04/ByteStore-Frontend) · [⚙️ Backend](https://github.com/Ayoubito04/ByteStore-Backend) |
+| 🖥️ **Lampreas Violeta** | App de escritorio para la gestión de una distribuidora. CRUD sobre PostgreSQL con patrón DAO / DAO Factory y doble persistencia (BD + JSON). | Java 17 · JavaFX · Maven · JDBC · PostgreSQL · Jackson | [💻 Código](https://github.com/Ayoubito04/Lampreas-Violeta) |
 
-### Plataforma web de videojuegos Full Stack
+### 🥊 GoFight
+* 📱 App móvil con React Native y Expo, APK distribuida con Expo Go
+* 🔌 API REST con más de 20 endpoints protegidos, desplegada en Render
+* 🔐 Login con Google OAuth y JWT, contraseñas hasheadas con bcrypt
+* ☁️ Gestión de imágenes con Cloudinary
+* 🔥 Rachas, puntos, ranking de usuarios y panel de administración
 
-**React · Vite · Node.js · Express · MongoDB · JWT**
-
-Proyecto final del **Máster en Desarrollo Web**.
-
-ByteStore es una plataforma web de videojuegos con funcionalidades como:
-
-* 🎮 Catálogo de videojuegos
-* 📚 Biblioteca personal
-* ⭐ Reviews
-* 🔐 Autenticación mediante JWT
-* 🗄️ Backend con Node.js y Express
-* 🍃 Base de datos MongoDB
-* ⚛️ Frontend desarrollado con React
+### 🎮 ByteStore
+* 🎮 Catálogo, biblioteca personal y reviews de usuarios
+* 🔐 Autenticación con JWT
 * 📊 Carga inicial de datos mediante procesamiento de Excel → CSV
 
-### 🔗 Enlaces
-
-**[🌐 Ver demo](https://byte-store-frontend-git-master-ayoubs-projects-8755d914.vercel.app/)**
-
-**[💻 Frontend](https://github.com/Ayoubito04/ByteStore-Frontend)**
-
-**[⚙️ Backend](https://github.com/Ayoubito04/ByteStore-Backend)**
+### 🖥️ Lampreas Violeta
+* 🎨 Interfaz con JavaFX
+* 🔗 Acceso a datos con JDBC y patrón DAO / DAO Factory
+* 📦 Doble persistencia: PostgreSQL + JSON con Jackson
 
 ---
 
-## 🏋️ GoFight
+## 🎓 Formación
 
-### Aplicación móvil de fitness
+* **Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM)** · 2024 – 2026 · Titulación oficial
+* **Máster en Desarrollo Web Full Stack** · ThePower · 2024 – 2026
 
-**React Native · Expo · Node.js · Express · Prisma · PostgreSQL · JWT**
+## 🌍 Idiomas
 
-Aplicación móvil Full Stack desarrollada como **Proyecto Final de Grado**.
-
-Incluye:
-
-* 📱 Aplicación móvil desarrollada con React Native y Expo
-* 🔌 API REST con Node.js y Express
-* 🗄️ PostgreSQL mediante Prisma ORM
-* 🔐 Autenticación con JWT
-* 🔒 Hashing de contraseñas mediante bcrypt
-* ☁️ Gestión de imágenes y archivos mediante Cloudinary
-* 🔥 Sistema de rachas
-* 🏆 Rankings
-* 🔥 Gamificación
-* 🖥️ Panel de administración
+🇪🇸 Español: nativo · 🏴 Valenciano: nativo · 🇬🇧 Inglés: intermedio (B2)
 
 ---
 
-## 🖥️ Lampreas Violeta
-
-### Aplicación de escritorio
-
-**Java 17 · JavaFX · Maven · JDBC · PostgreSQL**
-
-Aplicación de escritorio desarrollada en Java.
-
-* ☕ Java 17
-* 🎨 Interfaz gráfica con JavaFX
-* 🗄️ PostgreSQL
-* 🔗 Acceso a datos mediante JDBC
-* 🏗️ Patrón DAO
-* 📦 Serialización mediante Jackson
-* 🔧 Gestión del proyecto con Maven
-
----
-
-# 🎯 Qué hago
-
-### Frontend
-
-Creo interfaces modernas y responsivas utilizando **React**, tanto para aplicaciones web como móviles.
-
-### Backend
-
-Desarrollo **APIs REST**, lógica de negocio y sistemas de autenticación utilizando Node.js, Express y .NET.
-
-### Bases de datos
-
-Diseño y trabajo con bases de datos relacionales y NoSQL, utilizando tecnologías como **PostgreSQL, SQL Server, MongoDB y Prisma**.
-
-### Autenticación y seguridad
-
-Implemento sistemas de autenticación y autorización utilizando **JWT, bcrypt y control de acceso basado en roles**.
-
-### Trabajo en equipo
-
-Experiencia utilizando **Git y GitLab**, trabajando con ramas, resolución de conflictos y metodología ágil.
-
----
-
-# 📚 Formación
-
-🎓 **Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM)**
-ThePower / Prometeo
-
-🎓 **Máster en Desarrollo Web**
-ThePower
-
----
-
-# 🏅 Certificación
-
-**Microsoft Certified: Azure AI Fundamentals (AI-900) (en preparación)**
-
----
-
-# 🌍 Idiomas
-
-🇪🇸 **Español:** Nativo
-🇬🇧 **Inglés:** B2
-
----
-
-# 🌐 Portfolio
-
-¿Quieres conocer más sobre mí, mi experiencia y mis proyectos?
-
-### 👉 [Visita mi portfolio](#)
-
----
-
-# 📫 Contacto
+## 📊 Estadísticas
 
 <p>
-  <a href="https://github.com/Ayoubito04">
-    <img src="https://img.shields.io/badge/GitHub-Ayoubito04-181717?style=for-the-badge&logo=github" />
-  </a>
+  <img src="https://github-readme-stats.vercel.app/api?username=Ayoubito04&show_icons=true&theme=tokyonight&hide_border=true" height="160" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ayoubito04&layout=compact&theme=tokyonight&hide_border=true" height="160" />
+</p>
+
+---
+
+## 📫 Contacto
+
+<p>
+  <a href="https://portafolio-ayoub-arramdani-dev.vercel.app/"><img src="https://img.shields.io/badge/Portafolio-portafolio--ayoub--arramdani--dev.vercel.app-6d5ce7?style=for-the-badge" /></a>
+  <a href="https://www.linkedin.com/in/ayoub-arramdani-b49b64311"><img src="https://img.shields.io/badge/LinkedIn-ayoub--arramdani-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://github.com/Ayoubito04"><img src="https://img.shields.io/badge/GitHub-Ayoubito04-181717?style=for-the-badge&logo=github" /></a>
+  <a href="mailto:ayoubarramdani091@gmail.com"><img src="https://img.shields.io/badge/Gmail-ayoubarramdani091-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
   <a href="https://www.linkedin.com/in/ayoub-arramdani-b49b64311/">
     <img src="https://img.shields.io/badge/LinkedIn-Ayoub%20Arramdani-0A66C2?style=for-the-badge&logo=linkedin" />
   </a>
