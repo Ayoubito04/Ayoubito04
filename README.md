@@ -1,11 +1,33 @@
-# 👋 ¡Hola! Soy Ayoub Arramdani
-### 💻 Full Stack Developer · TypeScript · React · Node.js · .NET · Ciberseguridad
+<!-- Banner superior animado -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:3b82f6&height=180§ion=header&text=Ayoub%20Arramdani&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20Developer%20%7C%20Web%2C%20Mobile%2C%20IA%20%26%20Ciberseguridad&descAlignY=58&descSize=16" width="100%" alt="Banner animado de Ayoub Arramdani" />
+</p>
+
+<!-- Texto animado efecto máquina de escribir (Typing SVG) -->
+<p align="center">
+  <a href="https://portafolio-ayoub-arramdani-dev.vercel.app">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=3B82F6¢er=true&vCenter=true&width=650&lines=Full+Stack+Developer+%C2%B7+TypeScript+%26+React;Backend+con+Node.js%2C+.NET+(C%23)+y+PostgreSQL;Desarrollo+M%C3%B3vil+con+Flutter+%26+React+Native;Especializaci%C3%B3n+en+Ciberseguridad+%26+IA" alt="Typing SVG" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://portafolio-ayoub-arramdani-dev.vercel.app">
+    <img src="https://img.shields.io/badge/🌐_Portafolio_Web-0F172A?style=for-the-badge&logoColor=white" alt="Portafolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/ayoub-arramdani">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/Ayoubito04">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</p>
+
+---
 
 Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (**DAM**), Máster en **Desarrollo Web Full Stack** y actualmente cursando **2.º de DAW + Especialización en Ciberseguridad**. Construyo aplicaciones web, móviles y soluciones con IA de principio a fin: arquitectura, API REST, seguridad, base de datos y despliegue en producción.
 
 🎯 **Buscando prácticas curriculares de DAW (FCT) en remoto** o incorporación a equipo de producto donde aportar código desde el primer día.  
-📍 Alicante, España · 🌍 **Remoto** (o híbrido)  
-🌐 **[Portafolio Web](https://portafolio-ayoub-arramdani-dev.vercel.app)** · 💼 **[LinkedIn](https://www.linkedin.com/in/ayoub-arramdani)** · 🐙 **[GitHub](https://github.com/Ayoubito04)**
+📍 Alicante, España · 🌍 **Remoto** (o híbrido)
 
 ---
 
@@ -60,8 +82,8 @@ Desarrollo de módulos full-stack sobre la plataforma asistencial y sanitaria **
 
 | Proyecto | Descripción | Stack | Enlaces |
 | :--- | :--- | :--- | :--- |
-| **💼 Jin1Step** | Portal y app multiplataforma de búsqueda de empleo con análisis de compatibilidad mediante IA. | `Flutter` · `Dart` · `REST API` · `IA` | [🌐 Portafolio](https://portafolio-ayoub-arramdani-dev.vercel.app) · [💻 Código](https://github.com/Ayoubito04/JIn1step) |
-| **🏠 La Casa (Hackathon NVIDIA)** | Agente de IA que analiza contratos de alquiler frente a la legislación española para detectar cláusulas abusivas y estafas. | `Node.js` · `TypeScript` · `NVIDIA NIM API` | [💻 Código](https://github.com/Ayoubito04) |
+| **💼 Jin1Step** | Portal y app multiplataforma de búsqueda de empleo con análisis de compatibilidad mediante IA. | `Flutter` · `Dart` · `REST API` · `IA` | [💻 Código](https://github.com/Ayoubito04/JIn1step) |
+| **🏠 La Casa (Hackathon NVIDIA)** | Agente de IA que analiza contratos de alquiler frente a la legislación española para detectar cláusulas abusivas y estafas. | `Node.js` · `TypeScript` · `NVIDIA NIM API` | [💻 Código](https://github.com/lopezsellesarnau-cmd/before-you-pay) |
 | **🥊 GoFight** | App móvil de entrenamiento de boxeo y cardio con gamificación (rachas, puntos, ranking) y panel admin. TFG de DAM. | `React Native` · `Expo` · `Node.js` · `PostgreSQL` · `Prisma` | [💻 Código](https://github.com/Ayoubito04) |
 | **🎮 ByteStore** | Plataforma web full-stack de videojuegos con catálogo, biblioteca personal, reseñas y autenticación JWT. | `React` · `Vite` · `Node.js` · `MongoDB` · `JWT` | [💻 Código](https://github.com/Ayoubito04) |
 | **🖥️ Lampreas Violeta** | App de escritorio para la gestión de una distribuidora: CRUD con patrón DAO / DAO Factory y doble persistencia (PostgreSQL + JSON). | `Java 17` · `JavaFX` · `Maven` · `JDBC` · `PostgreSQL` · `Jackson` | [💻 Código](https://github.com/Ayoubito04) |
@@ -94,10 +116,7 @@ Desarrollo de módulos full-stack sobre la plataforma asistencial y sanitaria **
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ayoubito04&layout=compact&theme=tokyonight&hide_border=true" alt="Lenguajes más usados" />
 </p>
 
----
-
-## 📫 Contacto
-
-- 🌐 **Portafolio:** [portafolio-ayoub-arramdani-dev.vercel.app](https://portafolio-ayoub-arramdani-dev.vercel.app)
-- 💼 **LinkedIn:** [linkedin.com/in/ayoub-arramdani](https://www.linkedin.com/in/ayoub-arramdani)
-- 🐙 **GitHub:** [github.com/Ayoubito04](https://github.com/Ayoubito04)
+<!-- Banner inferior animado -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3b82f6,50:1e3a8a,100:0f172a&height=100§ion=footer" width="100%" alt="Footer animado" />
+</p>
