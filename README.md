@@ -111,8 +111,6 @@ Desarrollo de módulos full-stack sobre la plataforma asistencial y sanitaria **
 
 ## 📊 Estadísticas de GitHub
 
-## 📊 Estadísticas de GitHub
-
 <p align="center">
   <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=Ayoubito04&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="Estadísticas de GitHub de Ayoub" />
   <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Ayoubito04&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Lenguajes más usados" />
