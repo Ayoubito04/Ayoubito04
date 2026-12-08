@@ -1,33 +1,16 @@
-<!-- Banner superior animado -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:3b82f6&height=180§ion=header&text=Ayoub%20Arramdani&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20Developer%20%7C%20Web%2C%20Mobile%2C%20IA%20%26%20Ciberseguridad&descAlignY=58&descSize=16" width="100%" alt="Banner animado de Ayoub Arramdani" />
-</p>
-
-<!-- Texto animado efecto máquina de escribir (Typing SVG) -->
-<p align="center">
-  <a href="https://portafolio-ayoub-arramdani-dev.vercel.app">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=3B82F6¢er=true&vCenter=true&width=650&lines=Full+Stack+Developer+%C2%B7+TypeScript+%26+React;Backend+con+Node.js%2C+.NET+(C%23)+y+PostgreSQL;Desarrollo+M%C3%B3vil+con+Flutter+%26+React+Native;Especializaci%C3%B3n+en+Ciberseguridad+%26+IA" alt="Typing SVG" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://portafolio-ayoub-arramdani-dev.vercel.app">
-    <img src="https://img.shields.io/badge/🌐_Portafolio_Web-0F172A?style=for-the-badge&logoColor=white" alt="Portafolio" />
-  </a>
-  <a href="https://www.linkedin.com/in/ayoub-arramdani">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/Ayoubito04">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-</p>
-
----
+# 👋 ¡Hola! Soy Ayoub Arramdani
+### 💻 Full Stack Developer · TypeScript · React · Node.js · .NET · Ciberseguridad
 
 Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (**DAM**), Máster en **Desarrollo Web Full Stack** y actualmente cursando **2.º de DAW + Especialización en Ciberseguridad**. Construyo aplicaciones web, móviles y soluciones con IA de principio a fin: arquitectura, API REST, seguridad, base de datos y despliegue en producción.
 
 🎯 **Buscando prácticas curriculares de DAW (FCT) en remoto** o incorporación a equipo de producto donde aportar código desde el primer día.  
 📍 Alicante, España · 🌍 **Remoto** (o híbrido)
+
+<p>
+  <a href="https://portafolio-ayoub-arramdani-dev.vercel.app"><img src="https://img.shields.io/badge/🌐_Portafolio_Web-0F172A?style=for-the-badge&logoColor=white" alt="Portafolio" /></a>
+  <a href="https://www.linkedin.com/in/ayoub-arramdani"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/Ayoubito04"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+</p>
 
 ---
 
