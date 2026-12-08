@@ -1,135 +1,103 @@
 # 👋 ¡Hola! Soy Ayoub Arramdani
+### 💻 Full Stack Developer · TypeScript · React · Node.js · .NET · Ciberseguridad
 
-### 💻 Junior Full Stack Developer · React · Node.js · React Native · .NET
+Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (**DAM**), Máster en **Desarrollo Web Full Stack** y actualmente cursando **2.º de DAW + Especialización en Ciberseguridad**. Construyo aplicaciones web, móviles y soluciones con IA de principio a fin: arquitectura, API REST, seguridad, base de datos y despliegue en producción.
 
-<p>
-  <a href="https://portafolio-ayoub-arramdani-dev.vercel.app/"><img src="https://img.shields.io/badge/🌐_Portafolio-visitar-6d5ce7?style=for-the-badge" /></a>
-  <a href="https://www.linkedin.com/in/ayoub-arramdani-b49b64311"><img src="https://img.shields.io/badge/LinkedIn-Ayoub_Arramdani-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:ayoubarramdani091@gmail.com"><img src="https://img.shields.io/badge/Email-contactar-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-</p>
-
-Técnico Superior en **Desarrollo de Aplicaciones Multiplataforma (DAM)** y Máster en **Desarrollo Web Full Stack**. Construyo aplicaciones **web y móviles de principio a fin**: interfaz, API REST, autenticación, base de datos y despliegue en producción.
-
-Busco incorporarme a un equipo donde aportar y seguir aprendiendo. 📍 Alicante · Remoto o híbrido.
+🎯 **Buscando prácticas curriculares de DAW (FCT) en remoto** o incorporación a equipo de producto donde aportar código desde el primer día.  
+📍 Alicante, España · 🌍 **Remoto** (o híbrido)  
+🌐 **[Portafolio Web](https://portafolio-ayoub-arramdani-dev.vercel.app)** · 💼 **[LinkedIn](https://www.linkedin.com/in/ayoub-arramdani)** · 🐙 **[GitHub](https://github.com/Ayoubito04)**
 
 ---
 
 ## 🚀 Sobre mí
 
-* 🎓 Técnico Superior en **DAM** (titulación oficial)
-* 🎓 Máster en **Desarrollo Web Full Stack** — ThePower
-* 💼 Prácticas profesionales como **Full Stack Developer .NET** en Mercanza
-* ⚛️ Frontend con **React** · 📱 Móvil con **React Native, Flutter y Kotlin**
-* 🔧 Backend con **Node.js, Express y .NET (C#)**
-* 🗄️ Bases de datos **PostgreSQL, SQL Server, MySQL y MongoDB**
-* 🔐 Autenticación con **JWT, Google OAuth y RBAC**
-* 🤝 Trabajo en equipo con **Git / GitLab** y metodología ágil
-* 🌱 Próximo paso: **DAW** y seguir profundizando en desarrollo móvil
+- 🎓 **Técnico Superior en DAM** (Titulación oficial) y **Máster en Desarrollo Web Full Stack** — *ThePower*
+- 📚 Actualmente cursando **2.º de DAW** y **Especialización en Ciberseguridad** — *ThePower / Prometeo*
+- 💼 Experiencia profesional como **Full Stack Developer .NET** en **Mercanza** (entorno empresarial real)
+- ⚛️ **Frontend & Móvil:** React, Next.js, TypeScript, Tailwind CSS, React Native (Expo) y Flutter
+- 🔧 **Backend & IA:** Node.js, Express, .NET (C#), Java, APIs REST e integración de modelos de IA / LLMs
+- 🗄️ **Bases de datos:** PostgreSQL, SQL Server, MySQL, MongoDB, Prisma ORM y Supabase
+- 🔐 **Seguridad & DevOps:** JWT, Google OAuth, RBAC, validación en backend, Docker y Git/GitLab
 
 ---
 
-## 🛠️ Tecnologías
+## 🛠️ Stack Tecnológico
 
-### Frontend
-<p><img src="https://skillicons.dev/icons?i=react,js,html,css,vite" /></p>
+**Frontend**  
+`TypeScript` · `JavaScript` · `React` · `Next.js` · `Tailwind CSS` · `SCSS` · `HTML5` · `CSS3` · `Vite`
 
-**React · JavaScript · HTML · CSS · Vite**
+**Móvil**  
+`React Native` · `Expo` · `Flutter` · `Dart` · `Kotlin`
 
-### Móvil
-<p><img src="https://skillicons.dev/icons?i=react,flutter,dart,kotlin" /></p>
+**Backend & IA**  
+`Node.js` · `Express` · `.NET` · `C#` · `Java` · `REST API` · `Prisma ORM` · `Integración IA / APIs LLM`
 
-**React Native · Expo · Flutter · Dart · Kotlin · XML**
+**Bases de datos**  
+`PostgreSQL` · `SQL Server` · `MySQL` · `MongoDB` · `Supabase`
 
-### Backend
-<p><img src="https://skillicons.dev/icons?i=nodejs,express,dotnet,cs,java" /></p>
-
-**Node.js · Express · .NET · C# · Java · REST API · JWT**
-
-### Bases de datos
-<p><img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,prisma,supabase" /></p>
-
-**PostgreSQL · MySQL · SQL Server · MongoDB · Prisma · Supabase**
-
-### Herramientas
-<p><img src="https://skillicons.dev/icons?i=git,github,gitlab,vscode,idea,androidstudio,vercel" /></p>
-
-**Git · GitHub · GitLab · Visual Studio Code · IntelliJ IDEA · Android Studio · Cloudinary · Render · Vercel**
+**Seguridad, Cloud & Herramientas**  
+`Git` · `GitHub` · `GitLab` · `Docker` · `AWS (EC2, RDS, S3)` · `JWT / OAuth / RBAC` · `Swagger` · `Vercel` · `Render` · `Cloudinary`
 
 ---
 
 ## 💼 Experiencia profesional
 
-### Full Stack Developer .NET — Mercanza
-**Febrero 2026 – Junio 2026** · Madrid (remoto) · Prácticas profesionales
+### Full Stack Developer .NET — **Mercanza**
+*Febrero 2026 – Junio 2026 · Madrid (Remoto) · Prácticas profesionales*
 
-Aplicación asistencial y sanitaria para la **gestión de seguros de vida**, en un equipo que cubría el ciclo completo: del diseño de la base de datos a la interfaz. Área principal: gestión de acreditaciones.
+Desarrollo de módulos full-stack sobre la plataforma asistencial y sanitaria **mz-asistencial** para la gestión de seguros de vida, cubriendo el ciclo completo desde el modelo de datos hasta la interfaz:
 
-`.NET` · `C#` · `React` · `SQL Server` · `GitLab` · `RBAC`
+- **Acreditaciones sectoriales:** Desarrollo de UI adaptada al sistema de diseño, generación y descarga automática de PDFs, control de acceso basado en roles (**RBAC**) y filtrado dinámico por Mutua.
+- **Informes ICG:** Validación estricta de ficheros Excel y campos obligatorios, gestión de estados en base de datos y procesado desde el frontend.
+- **Acreditaciones individuales:** Implementación del flujo funcional completo y registros de auditoría (*audit logs*) alineados con los estándares del equipo.
+- **Refactorización y buenas prácticas:** Migración de cadenas de conexión y rutas hardcodeadas a `appsettings.json` / `secrets.json`, y coordinación de ramas mediante GitLab.
 
-* **Acreditaciones sectoriales:** UI adaptada al sistema de diseño, descarga automática de PDFs, control de acceso por perfiles (RBAC) y filtrado del grid por Mutua.
-* **Informes ICG:** validación de ficheros Excel y campos obligatorios, persistencia con estados y procesado desde el frontend.
-* **Acreditaciones individuales:** flujo funcional completo y logs de auditoría alineados con el estándar del equipo.
-* **Refactorización:** migración de conexiones y rutas hardcodeadas a `appsettings.json` / `secrets.json`; coordinación de ramas en GitLab.
+*Stack:* `.NET` · `C#` · `React` · `SQL Server` · `GitLab` · `RBAC`
 
 ---
 
 ## 📂 Proyectos destacados
 
 | Proyecto | Descripción | Stack | Enlaces |
-|---|---|---|---|
-| 🥊 **GoFight** | App móvil de fitness para boxeo con gamificación (rachas, puntos, ranking) y panel de administración. TFG de DAM · proyecto grupal. | React Native · Expo · Node.js · Express · PostgreSQL · Prisma · Supabase · Google OAuth · Render | [📱 Portal de descarga](https://proyecto2-react-8ed4-two.vercel.app) · [💻 Código](https://github.com/Ayoubito04/GoFight) |
-| 🎮 **ByteStore** | Galería de videojuegos full stack: catálogo, biblioteca personal y reviews con autenticación JWT. Proyecto final de máster. | React · Vite · Node.js · Express · MongoDB · JWT · Vercel | [🌐 Demo](https://byte-store-frontend-git-master-ayoubs-projects-8755d914.vercel.app/) · [💻 Frontend](https://github.com/Ayoubito04/ByteStore-Frontend) · [⚙️ Backend](https://github.com/Ayoubito04/ByteStore-Backend) |
-| 🖥️ **Lampreas Violeta** | App de escritorio para la gestión de una distribuidora. CRUD sobre PostgreSQL con patrón DAO / DAO Factory y doble persistencia (BD + JSON). | Java 17 · JavaFX · Maven · JDBC · PostgreSQL · Jackson | [💻 Código](https://github.com/Ayoubito04/Lampreas-Violeta) |
+| :--- | :--- | :--- | :--- |
+| **💼 Jin1Step** | Portal y app multiplataforma de búsqueda de empleo con análisis de compatibilidad mediante IA. | `Flutter` · `Dart` · `REST API` · `IA` | [🌐 Portafolio](https://portafolio-ayoub-arramdani-dev.vercel.app) · [💻 Código](https://github.com/Ayoubito04/JIn1step) |
+| **🏠 La Casa (Hackathon NVIDIA)** | Agente de IA que analiza contratos de alquiler frente a la legislación española para detectar cláusulas abusivas y estafas. | `Node.js` · `TypeScript` · `NVIDIA NIM API` | [💻 Código](https://github.com/Ayoubito04) |
+| **🥊 GoFight** | App móvil de entrenamiento de boxeo y cardio con gamificación (rachas, puntos, ranking) y panel admin. TFG de DAM. | `React Native` · `Expo` · `Node.js` · `PostgreSQL` · `Prisma` | [💻 Código](https://github.com/Ayoubito04) |
+| **🎮 ByteStore** | Plataforma web full-stack de videojuegos con catálogo, biblioteca personal, reseñas y autenticación JWT. | `React` · `Vite` · `Node.js` · `MongoDB` · `JWT` | [💻 Código](https://github.com/Ayoubito04) |
+| **🖥️ Lampreas Violeta** | App de escritorio para la gestión de una distribuidora: CRUD con patrón DAO / DAO Factory y doble persistencia (PostgreSQL + JSON). | `Java 17` · `JavaFX` · `Maven` · `JDBC` · `PostgreSQL` · `Jackson` | [💻 Código](https://github.com/Ayoubito04) |
 
-### 🥊 GoFight
-* 📱 App móvil con React Native y Expo, APK distribuida con Expo Go
-* 🔌 API REST con más de 20 endpoints protegidos, desplegada en Render
-* 🔐 Login con Google OAuth y JWT, contraseñas hasheadas con bcrypt
-* ☁️ Gestión de imágenes con Cloudinary
-* 🔥 Rachas, puntos, ranking de usuarios y panel de administración
-
-### 🎮 ByteStore
-* 🎮 Catálogo, biblioteca personal y reviews de usuarios
-* 🔐 Autenticación con JWT
-* 📊 Carga inicial de datos mediante procesamiento de Excel → CSV
-
-### 🖥️ Lampreas Violeta
-* 🎨 Interfaz con JavaFX
-* 🔗 Acceso a datos con JDBC y patrón DAO / DAO Factory
-* 📦 Doble persistencia: PostgreSQL + JSON con Jackson
+> 💡 *Puedes probar las demos en vivo y ver la arquitectura detallada de cada proyecto en mi **[Portafolio Web](https://portafolio-ayoub-arramdani-dev.vercel.app)**.*
 
 ---
 
 ## 🎓 Formación
 
-* **Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM)** · 2024 – 2026 · Titulación oficial
-* **Máster en Desarrollo Web Full Stack** · ThePower · 2024 – 2026
-
-## 🌍 Idiomas
-
-🇪🇸 Español: nativo · 🏴 Valenciano: nativo · 🇬🇧 Inglés: intermedio (B2)
+- **Especialización en Ciberseguridad** · *ThePower / Prometeo* · `2026 – Actualidad`
+- **Técnico Superior en Desarrollo de Aplicaciones Web (DAW)** · *ThePower / Prometeo* · `2026 – Actualidad`
+- **Máster en Desarrollo Web Full Stack** · *ThePower* · `2024 – 2026`
+- **Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM)** · *ThePower* · `2024 – 2026` · *Titulación oficial*
 
 ---
 
-## 📊 Estadísticas
+## 🌍 Idiomas
 
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=Ayoubito04&show_icons=true&theme=tokyonight&hide_border=true" height="160" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ayoubito04&layout=compact&theme=tokyonight&hide_border=true" height="160" />
+- 🇪🇸 **Español:** Nativo
+- 🏴 **Valenciano / Catalán:** Nativo
+- 🇬🇧 **Inglés:** Intermedio (B2 — lectura técnica fluida y comunicación profesional)
+
+---
+
+## 📊 Estadísticas de GitHub
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Ayoubito04&show_icons=true&theme=tokyonight&hide_border=true" alt="Estadísticas de GitHub de Ayoub" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ayoubito04&layout=compact&theme=tokyonight&hide_border=true" alt="Lenguajes más usados" />
 </p>
 
 ---
 
 ## 📫 Contacto
 
-<p>
-  <a href="https://portafolio-ayoub-arramdani-dev.vercel.app/"><img src="https://img.shields.io/badge/Portafolio-portafolio--ayoub--arramdani--dev.vercel.app-6d5ce7?style=for-the-badge" /></a>
-  <a href="https://www.linkedin.com/in/ayoub-arramdani-b49b64311"><img src="https://img.shields.io/badge/LinkedIn-ayoub--arramdani-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://github.com/Ayoubito04"><img src="https://img.shields.io/badge/GitHub-Ayoubito04-181717?style=for-the-badge&logo=github" /></a>
-  <a href="mailto:ayoubarramdani091@gmail.com"><img src="https://img.shields.io/badge/Gmail-ayoubarramdani091-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-</p>
-
----
-
-⭐ **Gracias por visitar mi perfil.**
-
+- 🌐 **Portafolio:** [portafolio-ayoub-arramdani-dev.vercel.app](https://portafolio-ayoub-arramdani-dev.vercel.app)
+- 💼 **LinkedIn:** [linkedin.com/in/ayoub-arramdani](https://www.linkedin.com/in/ayoub-arramdani)
+- 🐙 **GitHub:** [github.com/Ayoubito04](https://github.com/Ayoubito04)
